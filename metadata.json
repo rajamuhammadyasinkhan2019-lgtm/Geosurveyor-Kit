@@ -1,0 +1,9 @@
+{
+  "name": "GeoSurveyor Kit",
+  "description": "Professional-grade geological intelligence engine for ophiolite and basin analysis, featuring multimodal identification, structural reasoning, and bilingual Urdu/English reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
